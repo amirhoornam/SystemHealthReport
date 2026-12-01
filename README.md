@@ -2,7 +2,7 @@
 
 A PowerShell script that checks **disk space** and **uptime** on one or many Windows computers and creates a clean, self-contained **HTML report**.
 
-![Report preview](docs/preview.png)
+![Report preview](preview.png)
 
 ## Features
 
