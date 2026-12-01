@@ -1,0 +1,6 @@
+# One computer name per line.
+# Empty lines and lines starting with # are ignored.
+
+PC01
+PC02
+SRV-FILE01
